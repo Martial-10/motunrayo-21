@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motunrayo Deborah Kayode — Celebrating 21 Beautiful Years</title>
+<meta name="description" content="Join us in celebrating Motunrayo Deborah Kayode's 21st birthday — December 1, 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       PRELOADER
+  ============================================================ -->
+  <div id="preloader" aria-hidden="true">
+    <div class="seal">
+      <div class="seal-inner">M</div>
+    </div>
+    <p class="preloader-label">Preparing your invitation</p>
+  </div>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <a href="#top" class="nav-mark">M.D.K</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">The Celebrant</a></li>
+      <li><a href="#countdown">Countdown</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="message.html">Special Message</a></li>
+    </ul>
+
+    <div style="display:flex; align-items:center; gap:14px;">
+      <button class="music-toggle" id="musicToggle" aria-label="Toggle background music" aria-pressed="false" title="Toggle music">
+        <div class="bars"><span></span><span></span><span></span></div>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Background audio: birthday prayer -->
+  <audio id="bgMusic" loop preload="none">
+    <source src="assets/background-audio.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <header class="hero" id="top">
+    <div class="hero-frame"></div>
+    <div class="petals" id="petals"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow eyebrow">You are invited to celebrate with</p>
+      <h1 class="hero-name">Motunrayo<br>Deborah Kayode</h1>
+      <p class="hero-sub">Celebrating 21 Beautiful Years</p>
+
+      <div class="hero-date">
+        <svg viewBox="0 0 24 24" fill="none" width="16" height="16" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg>
+        December 1, 2026
+      </div>
+
+      <div class="hero-ctas">
+        <a href="#countdown" class="btn btn-primary">Celebrate With Me</a>
+        <a href="message.html" class="btn btn-ghost">View Message</a>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to explore">
+      <span>Scroll</span>
+      <span class="line"></span>
+    </a>
+  </header>
+
+  <!-- ============================================================
+       ABOUT / CELEBRANT
+  ============================================================ -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-portrait reveal">
+        <img src="assets/portrait-peach.jpg" alt="Portrait of Motunrayo, the celebrant" style="object-position: center 10%;">
+        <div class="about-portrait-frame"></div>
+        <div class="about-badge">21<br>Today</div>
+      </div>
+
+      <div class="about-text reveal reveal-delay-1">
+        <span class="eyebrow">The Celebrant</span>
+        <h2 class="section-heading">A Young lady of <em>grace</em>, strength &amp; light</h2>
+        <p>She is a quiet force hardworking, thoughtful, and endlessly kind. With a mind as sharp as it is beautiful, she moves through life with purpose, warmth, and a heart that cares deeply for others.</p>
+        <p>Every step she takes reflects resilience, intelligence, and a spirit that refuses to dim. She is not just amazing; she is intentional, inspiring, and effortlessly brilliant.</p>
+        <p>This chapter celebrates all that she is and all she is becoming, the dreamer, the achiever, the friend who loves deeply, and the soul that makes the world a little brighter just by being in it.</p>
+
+        <div class="about-stats">
+          <div>
+            <strong>21</strong>
+            <span>Years of Light</span>
+          </div>
+          <div>
+            <strong>01</strong>
+            <span>Dec 2026</span>
+          </div>
+          <div>
+            <strong>∞</strong>
+            <span>Reasons to Celebrate</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       COUNTDOWN
+  ============================================================ -->
+  <section class="countdown-section" id="countdown">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">The Big Day Approaches</span>
+        <h2 class="section-heading">Counting down to <em>December 1</em></h2>
+        <p class="lede">Every second brings us closer to the celebration of a lifetime.</p>
+      </div>
+
+      <div class="countdown-grid reveal reveal-delay-1" id="countdownGrid">
+        <div class="count-card">
+          <span class="count-num" id="cd-days">00</span>
+          <span class="count-label">Days</span>
+        </div>
+        <div class="count-card">
+          <span class="count-num" id="cd-hours">00</span>
+          <span class="count-label">Hours</span>
+        </div>
+        <div class="count-card">
+          <span class="count-num" id="cd-mins">00</span>
+          <span class="count-label">Minutes</span>
+        </div>
+        <div class="count-card">
+          <span class="count-num" id="cd-secs">00</span>
+          <span class="count-label">Seconds</span>
+        </div>
+      </div>
+
+      <p class="countdown-note reveal reveal-delay-2" id="countdownNote">Mark your calendars — December 1, 2026 is coming.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GALLERY
+  ============================================================ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Moments &amp; Memories</span>
+        <h2 class="section-heading">A glimpse into <em>her</em> journey</h2>
+        <p class="lede">A few frames from the story so far click any image for a closer look.</p>
+      </div>
+
+      <div class="gallery-grid reveal reveal-delay-1" id="galleryGrid">
+        <!-- Masonry layout: each photo keeps its natural aspect ratio, no forced cropping -->
+        <div class="gallery-item" data-caption="Radiant, always.">
+          <img src="assets/portrait-peach.jpg" alt="Motunrayo smiling outdoors" loading="lazy">
+          <div class="gallery-veil"><span>Radiant, always.</span><div class="expand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3H5a2 2 0 00-2 2v3M16 3h3a2 2 0 012 2v3M8 21H5a2 2 0 01-2-2v-3M16 21h3a2 2 0 002-2v-3"/></svg></div></div>
+        </div>
+        <div class="gallery-item" data-caption="Laughter, unfiltered.">
+          <img src="assets/gallery-1.jpg" alt="Motunrayo laughing in an ankara dress" loading="lazy">
+          <div class="gallery-veil"><span>Laughter, unfiltered.</span><div class="expand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3H5a2 2 0 00-2 2v3M16 3h3a2 2 0 012 2v3M8 21H5a2 2 0 01-2-2v-3M16 21h3a2 2 0 002-2v-3"/></svg></div></div>
+        </div>
+        <div class="gallery-item" data-caption="Soft moments, softer heart.">
+          <img src="assets/gallery-5.jpg" alt="Motunrayo smiling with eyes closed" loading="lazy">
+          <div class="gallery-veil"><span>Soft moments, softer heart.</span><div class="expand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3H5a2 2 0 00-2 2v3M16 3h3a2 2 0 012 2v3M8 21H5a2 2 0 01-2-2v-3M16 21h3a2 2 0 002-2v-3"/></svg></div></div>
+        </div>
+        <div class="gallery-item" data-caption="Golden hour glow.">
+          <img src="assets/gallery-2.jpg" alt="Motunrayo standing among garden flowers" loading="lazy">
+          <div class="gallery-veil"><span>Golden hour glow.</span><div class="expand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3H5a2 2 0 00-2 2v3M16 3h3a2 2 0 012 2v3M8 21H5a2 2 0 01-2-2v-3M16 21h3a2 2 0 002-2v-3"/></svg></div></div>
+        </div>
+        <div class="gallery-item" data-caption="Caught mid-smile.">
+          <img src="assets/gallery-4.jpg" alt="Motunrayo smiling candidly outdoors" loading="lazy">
+          <div class="gallery-veil"><span>Caught mid-smile.</span><div class="expand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3H5a2 2 0 00-2 2v3M16 3h3a2 2 0 012 2v3M8 21H5a2 2 0 01-2-2v-3M16 21h3a2 2 0 002-2v-3"/></svg></div></div>
+        </div>
+        <div class="gallery-item" data-caption="Twenty-one, and thriving.">
+          <img src="assets/gallery-3.jpg" alt="Motunrayo posing outdoors" loading="lazy">
+          <div class="gallery-veil"><span>Twenty-one, and thriving.</span><div class="expand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3H5a2 2 0 00-2 2v3M16 3h3a2 2 0 012 2v3M8 21H5a2 2 0 01-2-2v-3M16 21h3a2 2 0 002-2v-3"/></svg></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MESSAGE CTA — redirects to message.html
+  ============================================================ -->
+  <section class="message-cta">
+    <div class="container">
+      <a href="message.html" class="envelope reveal" aria-label="Open the special message">
+        <div class="envelope-body">
+          <div class="envelope-seal">M</div>
+          <div class="envelope-flap"></div>
+        </div>
+      </a>
+      <div class="reveal reveal-delay-1">
+        <span class="eyebrow">Before You Go</span>
+        <h2 class="section-heading">A special message <em>awaits</em></h2>
+        <p class="lede">Someone close to Motunrayo has written her a letter for this milestone birthday.</p>
+        <div style="margin-top:30px;">
+          <a href="message.html" class="btn btn-primary">Read a Special Message</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       LIGHTBOX
+  ============================================================ -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+      <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <img id="lightboxImg" src="" alt="">
+      <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <div class="container">
+      <p class="footer-mark">Motunrayo</p>
+      <p class="footer-tagline">Thank you for being an amazing friend, sister, mentee, daughter. Your presence is the best gift of all.</p>
+
+      <div class="social-row">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+        <a href="#" aria-label="Twitter / X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+        <a href="#" aria-label="Snapchat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c3 0 5 2.2 5 5.4 0 1.6.2 2.7.9 3.6.5.7 1.4 1 1.4 1.6 0 .8-1.4 1-2.1 1.3-.4.2-.3.6-.6 1.1-.4.7-1.2.6-2 .8-.7.2-1 1.3-2.6 1.3s-2-1.1-2.6-1.3c-.8-.2-1.6-.1-2-.8-.3-.5-.2-.9-.6-1.1-.7-.3-2.1-.5-2.1-1.3 0-.6.9-.9 1.4-1.6.7-.9.9-2 .9-3.6C7 5.2 9 3 12 3z"/></svg></a>
+        <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.4-4A8 8 0 1112 20a8 8 0 01-4.6-1.4L4 20z"/></svg></a>
+      </div>
+
+      <div class="footer-rule"></div>
+      <p class="footer-copy">&copy; 2026 Motunrayo Deborah Kayode. Crafted with love for a milestone worth celebrating. · <a href="message.html">Read the Message</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
